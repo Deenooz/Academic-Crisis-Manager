@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academic Crisis Assistant</title>
+
+    <style>
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #ffffff;
+        }
+
+        .bpFab {
+            display: none !important;
+        }
+
+        .bpWebchat {
+            position: fixed !important;
+            top: 0 !important;
+            right: 0 !important;
+            bottom: 0 !important;
+            left: 0 !important;
+
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            max-height: none !important;
+
+            border-radius: 0 !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/07/14/14/20260714145731-OU3HUU9W.js" defer></script>
+
+
+    <script>
+
+        window.botpress.on("webchat:initialized", function () {
+            console.log("Botpress initialized");
+
+            window.botpress.open();
+        });
+
+        window.botpress.on("webchat:ready", function () {
+            console.log("Botpress Webchat ready");
+        });
+
+        window.botpress.init({
+            botId: "c84836c1-fea2-4d91-8310-77810153df9a",
+            clientId: "21decb26-4486-4581-b75c-36904f68a803"
+        });
+    </script>
+
+</body>
+
+</html>
